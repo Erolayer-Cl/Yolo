@@ -1,0 +1,3 @@
+altura_m,distancia_m,pose,repeticion,modelo,frames,frames_con_deteccion,tasa,cajas_por_frame
+15.0,10.0,de_pie,1,coco,1734,570,0.329,0.505
+15.0,10.0,de_pie,1,n_final,1734,850,0.490,2.024
